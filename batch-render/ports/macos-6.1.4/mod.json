@@ -1,0 +1,84 @@
+{
+  "manifest_version": 2,
+  "mod": {
+    "id": "batch-render",
+    "name": "Export: Batch Render",
+    "area": "Export",
+    "version": "1.0.0",
+    "author": "Color Parade",
+    "description": "Reaper-style batch rendering: collect clips, time selections, cue sections and tracks as jobs and render them in one go, name files with wildcards ($project, $track, $date ...), normalize to peak, true peak, LUFS or RMS, and render stems through their groups, returns and master",
+    "documentation": "readme",
+    "homepage": "https://github.com/color-parade/bitwig-mods/tree/main/batch-render",
+    "tags": [
+      "export",
+      "render",
+      "batch",
+      "stems",
+      "cue markers",
+      "normalize",
+      "loudness",
+      "file names",
+      "reaper"
+    ]
+  },
+  "built_against": {
+    "bitwig_version": "6.1.4",
+    "platform": "macos",
+    "architecture": "universal"
+  },
+  "resources": {
+    "readme": {
+      "kind": "file",
+      "path": "README.md",
+      "media_type": "text/markdown"
+    },
+    "patterns": {
+      "kind": "directory",
+      "path": "patterns",
+      "persistence": "preserve"
+    },
+    "batch_render_icon": {
+      "kind": "file",
+      "path": "resources/batch-render.svg",
+      "media_type": "image/svg+xml"
+    }
+  },
+  "requires": [
+    {
+      "id": "action-menu-composition-framework",
+      "min_version": "0.8.0-dev.1"
+    },
+    {
+      "id": "preferences-composition-framework",
+      "min_version": "1.0.0"
+    },
+    {
+      "id": "notifications-framework",
+      "min_version": "0.3.0-dev.1"
+    },
+    {
+      "id": "panel-management-framework",
+      "min_version": "0.2.0-dev.1"
+    }
+  ],
+  "registrations": [
+    {
+      "id": "actions",
+      "consumer": "action-menu-composition-framework",
+      "descriptor": "actions.properties",
+      "jar": "helper.jar"
+    },
+    {
+      "id": "preferences",
+      "consumer": "preferences-composition-framework",
+      "descriptor": "preferences.properties",
+      "jar": "helper.jar"
+    },
+    {
+      "id": "panels",
+      "consumer": "panel-management-framework",
+      "descriptor": "panels.properties",
+      "jar": "helper.jar"
+    }
+  ]
+}

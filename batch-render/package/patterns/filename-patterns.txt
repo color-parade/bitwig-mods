@@ -1,0 +1,21 @@
+# Batch Render Queue: the Custom file-name pattern.
+# The first line below that isn't blank and doesn't start with # is used when
+# Settings > Mods > Batch Render Queue: File Names > File names is set to "Custom".
+# Edits take effect at the next render; no restart needed.
+#
+# Wildcards (any case):
+#   $project      the project's file name          $track     the track's name
+#   $tracknumber  01, 02 ... (00 for the master)   $index     the file's place in this export
+#   $count        files in this export             $orig      Bitwig's own name for the file
+#   $folder       the export folder's name         $job       the job's number in the queue
+#   $range        the job's bars, bars 9-17       $type      Clip, Time selection or Tracks
+#   $clip         the clip's name (else the track's)
+#   $region       the cue marker's name (cue section jobs)
+#   $date 2026-11-22   $time 14-05-09   $year $month $day $hour $minute $second   $$ a literal $
+# A / makes a sub-folder inside the export folder. The extension is always Bitwig's.
+#
+# Examples:
+#   $project/$tracknumber $track
+#   $project - $track - $date
+#   Stems/$project_$track
+$project - $tracknumber - $track

@@ -1,0 +1,7 @@
+# Build outputs and Bitwig-derived files: rebuilt from source, never committed
+*.jar
+*.zip
+*.class
+*.tsv.gz
+build/
+.DS_Store
